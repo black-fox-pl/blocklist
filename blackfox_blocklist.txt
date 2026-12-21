@@ -1,5 +1,5 @@
 # A list of websites containing links from email spam, based on my own experiences and sources
-# Updated 2026-12-15
+# Updated 2026-12-21
 0.dokti.pl
 1.dr-n.pl
 1ltuylw4zf.execute-api.eu-central-1.amazonaws.com
@@ -408,3 +408,4 @@ reiner.com.pl
 j665k8hu3ob6tvy.s3.us-east-2.amazonaws.com
 pocketoriginal.com
 thuissignaal.nl
+blendereducation.com
